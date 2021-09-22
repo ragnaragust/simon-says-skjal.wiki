@@ -1,6 +1,6 @@
 # simon says.
 
-[hönnunar teikning](https://github.com/VESM1VS/H21-1/blob/master/Verkefni/verkefni4.md)
+[hönnunarteikning](https://www.bing.com/images/search?view=detailV2&insightstoken=bcid_RK9xKf0dvkEDeKhPr2ZhGRdX8EgH......k*ccid_r3Ep%2FR2%2B&form=SBIWSB&iss=SBIUPLOADGET&selectedindex=0&id=-757045098&ccid=r3Ep%2FR2%2B&exph=359&expw=766&vt=2&sim=11)
 
 [lokaafurð](https://www.bing.com/images/search?view=detailV2&insightstoken=bcid_RA1nmZpdhkEDeKhPr2ZhGRdX8EgH.....88*ccid_DWeZml2G&form=SBIWSB&iss=SBIUPLOADGET&selectedindex=0&id=2037658812&ccid=DWeZml2G&exph=587&expw=436&vt=2&sim=11)
 
