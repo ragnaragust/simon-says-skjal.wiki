@@ -1,7 +1,5 @@
-# simon says.
-
-[hönnunarteikning](https://www.bing.com/images/search?view=detailV2&insightstoken=bcid_RK9xKf0dvkEDeKhPr2ZhGRdX8EgH......k*ccid_r3Ep%2FR2%2B&form=SBIWSB&iss=SBIUPLOADGET&selectedindex=0&id=-757045098&ccid=r3Ep%2FR2%2B&exph=359&expw=766&vt=2&sim=11)
-
-[lokaafurð](https://www.bing.com/images/search?view=detailV2&insightstoken=bcid_RA1nmZpdhkEDeKhPr2ZhGRdX8EgH.....88*ccid_DWeZml2G&form=SBIWSB&iss=SBIUPLOADGET&selectedindex=0&id=2037658812&ccid=DWeZml2G&exph=587&expw=436&vt=2&sim=11)
-
-[lóðun](https://www.bing.com/images/search?view=detailV2&insightsToken=bcid_RO2Y1eeIh0EDqxcxoNWLuD9SqbotqVTdP10&FORM=SBIWSB&idpp=sbiwsb&iss=SBIUPLOADGET)
+# Simon Says
+---
+Simon says verkefnið byrjaði vel, ég var í smá stund að fatta hvernig verkafnið átti að vera en eftir þegar að ég náði því gekk það ágætlega. Mestu mistökin voru að huggsa ekki á fram í tíman, ég gerði mörg mistök sem ekki voru hægt að laga eða tóku langan tíma að laga. Til dæmis var boxið ekki nógu stórt vírarnir voru illa merktir.
+ég náði samt að lóða allt saman og festa við kassann, tvö ljósin virkuðu ekki og hin tvö voru svolítið leiðinleg en virka einstökusinnum. Hinsvegar virka allir takkarnir og buzzerinn líka. En aftur, ef ég hefði huggsað aðeins fram í tíman hefði gengið miklu betur.
+Ég lóðaði vel á sumum stöðum og ekki á öðrum. Það var mikill munur á stífum vír og lausum, það var létt að lóða stífu vírana en ekki lausu.
